@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "type": "hair",
+  "updatedAt": "2026-12-21T14:06:55.606507Z",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "hair_20261221_blondebob",
+      "type": "hair",
+      "name": "浅金色短波波卷发",
+      "nameEn": "Platinum blonde short wavy bob",
+      "desc": "浅金色（铂金金）短波波头，发长至下颌至颈侧之间，侧分发缝，无刘海，发丝带自然松散波浪卷度，发尾外翻微卷，蓬松轻盈，露出耳朵与珍珠耳钉位置。",
+      "prompt": "platinum blonde short wavy bob haircut, chin to neck length, side part, no bangs, loose soft waves, slightly flicked-out ends, airy volume",
+      "tags": [
+        "浅金短发",
+        "波波头",
+        "自然卷",
+        "侧分",
+        "无刘海"
+      ],
+      "fields": {
+        "length": "短发，发尾至下颌至颈侧之间",
+        "bangs": "无刘海，侧分发缝",
+        "texture": "松散自然波浪卷，发尾微外翻，蓬松轻盈",
+        "color": "浅金色（铂金金）",
+        "styling": "自然披散，露出耳部"
+      },
+      "image": "hair/images/hair_20261221_blondebob.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_blonde_threeview.png",
+        "images": [
+          "_sources/ref_20261221_blonde_threeview.png",
+          "_sources/ref_20261221_blonde_face.png"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T14:06:55.606507Z",
+      "updatedAt": "2026-12-21T14:06:55.606507Z"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hair_20261221_blacklong",
+      "type": "hair",
+      "name": "黑色中分超长直发",
+      "nameEn": "Black center-parted extra-long straight hair",
+      "desc": "乌黑超长直发，中分发缝，无刘海，两侧长发垂至腰胯附近，发丝顺直光滑、发尾自然收束；人物右侧耳上方别一枚白色毛绒发夹。",
+      "prompt": "extra-long straight black hair, center part, no bangs, smooth sleek texture, face-framing front strands, hair reaching waist to hips, natural tapered ends, small white fluffy hairclip above one ear",
+      "tags": [
+        "黑长直",
+        "中分",
+        "无刘海",
+        "白色毛绒发夹"
+      ],
+      "fields": {
+        "length": "超长发，垂至腰胯附近",
+        "bangs": "无刘海，中分",
+        "texture": "顺直光滑，少量自然碎发",
+        "color": "乌黑色",
+        "styling": "自然披散，人物右侧耳上方白色毛绒发夹"
+      },
+      "image": "hair/images/hair_20261221_blacklong.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_anchor.webp",
+        "images": [
+          "_sources/ref_20261221_anchor.webp",
+          "_sources/ref_20261221_threeview.webp"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T12:27:21.673340Z",
+      "updatedAt": "2026-12-21T12:27:21.673340Z"
+    }
+  ]
+}
