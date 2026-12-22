@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-21T14:06:55.606507Z",
+  "types": {
+    "hair": {
+      "index": "hair/index.json",
+      "count": 2
+    },
+    "outfit": {
+      "index": "outfit/index.json",
+      "count": 2
+    },
+    "shoe": {
+      "index": "shoe/index.json",
+      "count": 2
+    },
+    "pose": {
+      "index": "pose/index.json",
+      "count": 2
+    }
+  }
+}
