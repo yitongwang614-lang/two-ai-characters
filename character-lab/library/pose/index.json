@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "type": "pose",
+  "updatedAt": "2026-12-21T14:06:55.606507Z",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "pose_20261221_blonde_frontstand",
+      "type": "pose",
+      "name": "正面自然站姿（浅金短发角色）",
+      "nameEn": "Front-facing natural standing pose",
+      "desc": "按主参考图左most正面面板提取：身体正对镜头，头部端正、视线直视镜头，肩部放松水平，双臂自然垂于身侧、手指放松，双腿并拢站直，双脚并拢，重心均匀；展示图为灰色关节人偶全身。非自拍。",
+      "prompt": "front-facing full-body standing pose, head upright looking directly at camera, relaxed level shoulders, arms resting naturally at sides, legs together, feet together, even weight distribution, eye-level camera",
+      "tags": [
+        "正面",
+        "全身站姿",
+        "双臂垂于身侧",
+        "双脚并拢"
+      ],
+      "fields": {
+        "pose": "正对镜头站立，头端正，肩放松，双臂自然垂于身侧，双腿并拢，双脚并拢",
+        "camera": "与视线齐平，正面机位",
+        "framing": "全身入画（姿势源自主参考左most正面站姿面板）",
+        "mood": "平静温和，浅笑",
+        "selfie": "否"
+      },
+      "image": "pose/images/pose_20261221_blonde_frontstand.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_blonde_threeview.png",
+        "images": [
+          "_sources/ref_20261221_blonde_threeview.png"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T14:06:55.606507Z",
+      "updatedAt": "2026-12-21T14:06:55.606507Z"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "pose_20261221_frontstand",
+      "type": "pose",
+      "name": "正面自然站姿",
+      "nameEn": "Front-facing natural standing pose",
+      "desc": "按主参考图提取：身体正对镜头，头部端正、视线直视镜头，肩部放松水平，双臂自然垂于身侧，重心均匀；展示图为灰色关节人偶全身。非自拍。",
+      "prompt": "front-facing head-and-shoulders pose, head upright, eyes looking directly at camera, relaxed level shoulders, arms resting naturally at sides, calm gentle expression, eye-level camera",
+      "tags": [
+        "正面",
+        "头部特写",
+        "直视镜头",
+        "平静"
+      ],
+      "fields": {
+        "pose": "正对镜头站立，头端正，肩放松，双臂自然垂于身侧",
+        "camera": "与视线齐平，正面机位",
+        "framing": "全身入画（姿势源自主参考正面头部特写：头端正、肩放松、双臂垂于身侧）",
+        "mood": "平静温和，浅笑",
+        "selfie": "否"
+      },
+      "image": "pose/images/pose_20261221_frontstand.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_anchor.webp",
+        "images": [
+          "_sources/ref_20261221_anchor.webp"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T12:27:21.673340Z",
+      "updatedAt": "2026-12-21T12:27:21.673340Z"
+    }
+  ]
+}
