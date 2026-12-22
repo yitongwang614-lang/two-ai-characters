@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "type": "outfit",
+  "updatedAt": "2026-12-21T14:06:55.606507Z",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "outfit_20261221_whiteribbed",
+      "type": "outfit",
+      "name": "白色罗纹细肩带连衣短裙",
+      "nameEn": "White ribbed spaghetti-strap bodycon mini dress",
+      "desc": "白色细罗纹针织感贴身连衣短裙，细肩带，方领微弧领口，修身收腰，裙长至大腿中部，直筒微包臀下摆；成套包含白色尖头细高跟鞋。",
+      "prompt": "white ribbed knit spaghetti-strap bodycon mini dress, thin straps, square slightly curved neckline, fitted waist, mid-thigh straight hem, fine vertical ribbing, white pointed-toe stiletto pumps included",
+      "tags": [
+        "白色连衣短裙",
+        "罗纹",
+        "细肩带",
+        "贴身",
+        "方领"
+      ],
+      "fields": {
+        "silhouette": "贴身修身、收腰包臀的直筒短裙廓形",
+        "pieces": [
+          "白色罗纹细肩带连衣短裙",
+          "白色尖头细高跟鞋"
+        ],
+        "layers": [
+          "单层罗纹针织感裙身"
+        ],
+        "fabrics": [
+          "细竖罗纹针织感面料（外观）"
+        ],
+        "details": [
+          "细肩带",
+          "方领微弧领口",
+          "细竖罗纹纹理",
+          "大腿中部直筒下摆"
+        ],
+        "palette": [
+          "纯白色",
+          "暖白色"
+        ]
+      },
+      "image": "outfit/images/outfit_20261221_whiteribbed.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_blonde_threeview.png",
+        "images": [
+          "_sources/ref_20261221_blonde_threeview.png",
+          "_sources/ref_20261221_blonde_face.png"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T14:06:55.606507Z",
+      "updatedAt": "2026-12-21T14:06:55.606507Z"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "outfit_20261221_whitedress",
+      "type": "outfit",
+      "name": "白色细吊带高低摆连衣裙",
+      "nameEn": "White spaghetti-strap high-low dress",
+      "desc": "白色细吊带连衣裙，平直微弧领口，胸前细密褶皱，收腰腰封式腰节，轻盈半透层叠裙摆，前短后长、高低不对称尖角下摆；成套包含白色细带高跟凉鞋。",
+      "prompt": "white spaghetti-strap dress, straight slightly curved neckline, finely ruched bodice, defined fitted waistband, flowing lightweight layered skirt, asymmetric high-low pointed hem, sheer chiffon-like outer layer, white strappy heeled sandals included",
+      "tags": [
+        "白色连衣裙",
+        "细吊带",
+        "高低摆",
+        "收腰",
+        "雪纺感"
+      ],
+      "fields": {
+        "silhouette": "修身收腰、上紧下松的A字飘逸廓形",
+        "pieces": [
+          "白色细吊带连衣裙",
+          "白色细带高跟凉鞋"
+        ],
+        "layers": [
+          "细褶上身",
+          "腰封式腰节",
+          "半透层叠高低摆裙身"
+        ],
+        "fabrics": [
+          "轻盈半透的雪纺感面料（外观）"
+        ],
+        "details": [
+          "细吊带",
+          "胸前细褶",
+          "收腰腰节",
+          "前短后长不对称尖角下摆"
+        ],
+        "palette": [
+          "纯白色",
+          "暖白色"
+        ]
+      },
+      "image": "outfit/images/outfit_20261221_whitedress.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_anchor.webp",
+        "images": [
+          "_sources/ref_20261221_anchor.webp",
+          "_sources/ref_20261221_threeview.webp"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T12:27:21.673340Z",
+      "updatedAt": "2026-12-21T12:27:21.673340Z"
+    }
+  ]
+}
