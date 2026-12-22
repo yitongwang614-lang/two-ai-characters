@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "type": "shoe",
+  "updatedAt": "2026-12-21T14:06:55.606507Z",
+  "items": [
+    {
+      "schemaVersion": 1,
+      "id": "shoe_20261221_whitepumps",
+      "type": "shoe",
+      "name": "白色尖头细高跟鞋",
+      "nameEn": "White pointed-toe stiletto pumps",
+      "desc": "白色尖头浅口高跟鞋，细高跟，鞋面光面简洁、无装饰、无系带。",
+      "prompt": "white pointed-toe stiletto pumps, low-cut vamp, slim high heel, smooth plain upper, no straps, minimalist no decoration",
+      "tags": [
+        "白色高跟鞋",
+        "尖头",
+        "细高跟",
+        "浅口"
+      ],
+      "fields": {
+        "style": "尖头浅口细高跟鞋",
+        "toe": "尖头，浅口鞋面",
+        "heel": "细高跟",
+        "material": "光面材质（外观，未确认具体材质）",
+        "color": "白色",
+        "details": [
+          "无系带",
+          "无额外装饰"
+        ]
+      },
+      "image": "shoe/images/shoe_20261221_whitepumps.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_blonde_threeview.png",
+        "images": [
+          "_sources/ref_20261221_blonde_threeview.png",
+          "_sources/ref_20261221_blonde_face.png"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T14:06:55.606507Z",
+      "updatedAt": "2026-12-21T14:06:55.606507Z"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "shoe_20261221_whiteheels",
+      "type": "shoe",
+      "name": "白色细带高跟凉鞋",
+      "nameEn": "White thin-strap heeled sandals",
+      "desc": "白色露趾高跟凉鞋，脚趾处一条细横带，脚踝一条细环带，细高跟，鞋面光面简洁、无装饰。",
+      "prompt": "white open-toe heeled sandals, single thin toe strap, thin ankle strap, slim high heel, smooth plain upper, minimalist no decoration",
+      "tags": [
+        "白色凉鞋",
+        "细带",
+        "露趾",
+        "细高跟"
+      ],
+      "fields": {
+        "style": "细带露趾高跟凉鞋",
+        "toe": "露趾，单条细横带",
+        "heel": "细高跟",
+        "material": "光面材质（外观，未确认具体材质）",
+        "color": "白色",
+        "details": [
+          "脚踝细环带",
+          "无额外装饰"
+        ]
+      },
+      "image": "shoe/images/shoe_20261221_whiteheels.webp",
+      "thumb": "",
+      "width": 1344,
+      "height": 1792,
+      "source": {
+        "image": "_sources/ref_20261221_anchor.webp",
+        "images": [
+          "_sources/ref_20261221_anchor.webp",
+          "_sources/ref_20261221_threeview.webp"
+        ],
+        "url": ""
+      },
+      "createdAt": "2026-12-21T12:27:21.673340Z",
+      "updatedAt": "2026-12-21T12:27:21.673340Z"
+    }
+  ]
+}
