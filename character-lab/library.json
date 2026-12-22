@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "characters": [
+    {
+      "schemaVersion": 3,
+      "id": "char_20261221_whitedress",
+      "profile": {
+        "name": "白裙黑长直角色",
+        "gender": "女",
+        "age": "",
+        "region": "",
+        "height": "",
+        "occupation": "",
+        "hobbies": "",
+        "personality": ""
+      },
+      "notes": "2026-12-21 由 Daniela 的参考图生成的角色设定素材导入。形象锁定：黑长直发、白色毛绒发夹（以锚点图侧别为准）、白色细吊带高低摆雪纺裙、白色细带高跟凉鞋。参考图顺序：00正面头部特写身份锚点（主参考）、01三视图、02七视角转面图、03六表情设定图、04面部超微距细节。完整素材集（含05比例标注图、06比例数据表）在 ~/workspace/character-set-20261221/；锚点图实测三庭248/281/208px（33.6%/38.1%/28.2%）、五眼4.63，为像素实测非真实人体测量。不合格半脸版与裁切拼版未导入。",
+      "referenceImageId": "img_20261221_anchor",
+      "referenceImageIds": [
+        "img_20261221_anchor",
+        "img_20261221_threeview",
+        "img_20261221_sevenangle",
+        "img_20261221_expressions",
+        "img_20261221_macro"
+      ],
+      "referenceSource": "path",
+      "referencePrompt": "",
+      "card": {
+        "imageId": "img_20261221_whitedress_card_lineup",
+        "prompt": "创作一张横版 16:9 的成年角色参考图，不是游戏卡面；画面不出现任何文字、标题、页眉、页脚、身高尺或边框。\n纯白无缝摄影棚背景，明亮均匀的棚拍光；六个竖幅画面等距排列，左侧三格全身，右侧三格头部和肩部；幅与幅之间留细窄白缝，不要黑色边框。\n参考图规则：附件五张是同一成年角色的参考图，第一张正面头部特写是主参考，锁定同一张脸和发夹侧别；第二张三视图锁定全身比例、服装和鞋；其余三张确认同一张脸、同一骨相、同一肤色、同一发型与发色、同一身高和体型。如果图之间有差异，以第一、二张最清晰、最一致的特征为准，不要当成多个人，也不要平均成陌生人。所有视图都必须是同一个人，不换脸、不换族裔、不出现第二个人。参考图的背景、姿势、文字和排版不复制；但发型、发夹、服装和鞋必须按参考图锁定复制。\n角色资料（只作为设定依据，不印在画面）：\n姓名：白裙黑长直角色\n性别：女\n女性选角：以参考图的脸型、眼型、肤色和发型为唯一标准，在参考图已有的轮廓内协调比例。正面让眉眼舒展，虹膜上下有自然眼睑包覆，唇线柔和；脸颊保留柔软体积，下颌转角往颏尖缓缓收拢。侧面让眉心至鼻梁的起伏细腻、鼻尖有清晰转折，唇峰与下巴衔接自然。\n角色锁定：成年女性，乌黑中分超长直发，无刘海，发丝顺直光滑，两侧长发垂至腰胯附近；一枚白色毛绒发夹别在人物自身右侧耳上方（正面视图中位于画面左侧），六个视图中始终保持在人物自身同一侧，不得镜像换边，背面视图中应位于画面右侧。干净自然妆，眉眼清晰，皮肤保留真实纹理；不要新增参考图没有的浓妆、首饰或饰品。\n造型锁定（六个视图完全一致，覆盖模板默认造型）：白色细吊带高低摆雪纺连衣裙，平直微弧领口，胸前细密褶皱，收腰腰封式腰节，轻盈层叠裙摆，前短后长、高低不对称尖角下摆；白色露趾细带高跟凉鞋，脚趾处一条细横带、脚踝一条细环带、细高跟。不要换成运动内衣、短裤、泳装或其他服装，不要赤足。保持成年、着装完整、非裸露、非性化。\n六个竖幅从左到右：\n1) 正面全身：完整发顶到鞋底，双脚落地，双臂自然下垂或微离身，白色毛绒发夹在画面左侧，白裙高低摆和白色细带高跟凉鞋完整入镜。\n2) 侧面全身：身体朝画面左，完整全身，与正面同一人、同一套服装和鞋，发夹仍在人物自身右侧。\n3) 背面全身：完整后脑、背部、裙子后幅、腿和鞋跟，发夹在画面右侧；不要转身看镜头。\n4) 正面头部和肩部特写：完整发际线、五官、颈肩和锁骨，正面看镜头，发夹在画面左侧清晰可见。\n5) 四分之三侧面头部和肩部特写：同一张脸，朝发夹一侧微转，清楚展示鼻梁、颧骨、下颌线和白色毛绒发夹。\n6) 背面头部、后脑和肩部：完整后脑、发缝和发尾，发夹在画面右侧，不要转身看镜头。\n左三格等宽等高；右三格略宽、等高；所有画面同一个人、同一服装、同一发型、同一肤色，人物比例一致、高度对齐，全身格头顶到鞋底完整入镜、不裁切；不要文字、水印、logo、品牌标志、签名、边框、标题或装饰。\n不要出现第二个人、重复人物、错误手指或多余肢体。",
+        "template": "lineup",
+        "width": 2048,
+        "height": 1152,
+        "createdAt": "2026-12-21T15:38:07.255Z"
+      },
+      "createdAt": "2026-12-21T12:25:11.392307Z",
+      "updatedAt": "2026-12-21T15:38:07.255Z"
+    },
+    {
+      "schemaVersion": 3,
+      "id": "char_20261221_blondebob",
+      "profile": {
+        "name": "浅金短卷发白裙角色",
+        "gender": "女",
+        "age": "",
+        "region": "",
+        "height": "",
+        "occupation": "",
+        "hobbies": "",
+        "personality": ""
+      },
+      "notes": "2026-12-21 由 Daniela 提供的参考图导入（暂用名，无正式姓名）。形象锁定：成年女性，浅金色短波波卷发，左眼下小痣，珍珠耳钉，清淡妆容；白色罗纹细肩带贴身连衣短裙（方领微弧领口、细肩带、大腿中部裙长）；白色尖头细高跟鞋。参考图顺序：全身三视图（主参考，左most正面站姿面板为姿势/机位主参考）、面部设定图。同日生成的 CHARACTER DESIGN BOARD 设定表（workspace/imagine_media/media-generation-character-design-board-by-ais-0-6c8dc419-4acf-4b66-9f61-3788b0e4aec2.webp，2048×1152）为派生图且不匹配 classic/studio/lineup/outfit 任一 card 模板，未设为 card、未作为参考图导入，避免派生图文字排版污染后续生成；原文件保留在 imagine_media。",
+      "referenceImageId": "img_20261221_blonde_threeview",
+      "referenceImageIds": [
+        "img_20261221_blonde_threeview",
+        "img_20261221_blonde_face"
+      ],
+      "referenceSource": "path",
+      "referencePrompt": "",
+      "card": {
+        "imageId": "img_20261221_blonde_card_studio",
+        "prompt": "创作一张横版 3:2 的成年角色参考图，不是游戏卡面；画面不出现任何文字、标题、页眉、页脚、身高尺或边框。\n浅灰无缝摄影棚背景，柔和均匀的棚拍光；四个竖幅画面并排，左侧一个加宽，右侧三个等宽，幅与幅之间留极细的浅灰缝，不要黑色分割线。\n参考图规则：第一张和第二张图片是同一成年角色的参考图（第一张全身三视图为主参考，第二张面部设定图）。综合两张图确认同一张脸、同一骨相、同一肤色、同一发型与发色、同一身高和体型；所有视图都必须是同一个人，不换脸、不换族裔、不出现第二个人。参考图的灰色背景、原有排版和文字不复制。\n角色锁定：成年女性，浅金色短波波卷发（侧分、无刘海、发长至下颌与颈侧、松散波浪卷），左眼下小痣，珍珠耳钉，清淡自然妆容，皮肤保留真实纹理。痣、耳钉、发缝保持在人物自身的同一侧。\n造型锁定（四个视图完全一致）：白色罗纹细肩带贴身连衣短裙，方领微弧领口、细肩带、细竖罗纹、收腰、大腿中部裙长；白色尖头细高跟鞋。不要换成运动内衣、短裤或其他服装，不要赤足。保持成年、着装完整、非性化。\n四个竖幅从左到右：\n1) 大特写：占左侧加宽竖幅，头部到胸口，正面看镜头，完整发际线、五官、颈肩和锁骨，左眼下小痣和珍珠耳钉清晰可见；柔和眼神光，同一张脸。\n2) 正面全身：完整发顶到鞋底，双脚落地，双臂自然下垂，站姿平静；人物居中，白色罗纹短裙和白色尖头高跟鞋完整入镜。\n3) 侧面全身：身体侧向画面左，完整全身，与正面同一人、同一套服装和鞋。\n4) 背面全身：完整后脑、背部、裙子后幅、腿和鞋跟；不要转身看镜头。\n各幅人物比例一致，四格高度对齐；背景连续浅灰；不要文字、水印、logo、品牌标志、签名、边框、标题或装饰。\n不要出现第二个人、重复人物、错误手指或多余肢体。",
+        "template": "studio",
+        "width": 1920,
+        "height": 1280,
+        "createdAt": "2026-12-21T14:20:31.166Z"
+      },
+      "createdAt": "2026-12-21T14:06:55.606507Z",
+      "updatedAt": "2026-12-21T14:20:31.166Z"
+    }
+  ],
+  "renders": [
+    {
+      "id": "render_20261221_002",
+      "imageId": "img_20261221_blonde_render",
+      "prompt": "生成一张新的角色图，不是角色卡。不要卡面排版、九宫格、多视图、文字标签、身高尺或边框。\n3:4 竖版，目标 4K；单人，全身或七分身，主体清晰。\n附件第一张是角色身份参考（角色卡或用户上传的图）：保持同一张脸、同一骨相、同一肤色、同一身高和体型；可以沿用参考图的基础发型。不要复制参考图的排版、文字、背景、服装或多视图。\n附件后面的图是本次选中的素材参考（发型 / 服装 / 鞋履 / 姿势）：只提取对应素材的轮廓、结构、颜色、材质和设计细节，用来忠实还原素材；不要复制素材图里的人台、人物、脸、背景、文字、姿势或排版，也不要把素材图当成第二个角色。身份和脸始终以第一张身份参考为准。附件顺序依次为：身份卡、发型素材、服装素材、鞋履素材、姿势素材；其中姿势素材只提取其站姿与机位（正面自然站姿），不复制灰色人偶本身。\n所有角色均为成年人；服装完整、非暴露、非性化；不要内衣、泳装、裸露或性化姿势。\n角色资料：浅金短卷发白裙角色\n发型：浅金色（铂金金）短波波头，发长至下颌至颈侧之间，侧分发缝，无刘海，发丝带自然松散波浪卷度，发尾外翻微卷，蓬松轻盈，露出耳朵与珍珠耳钉位置。；platinum blonde short wavy bob haircut, chin to neck length, side part, no bangs, loose soft waves, slightly flicked-out ends, airy volume\n服装（含鞋履）：白色细罗纹针织感贴身连衣短裙，细肩带，方领微弧领口，修身收腰，裙长至大腿中部，直筒微包臀下摆；成套包含白色尖头细高跟鞋。；white ribbed knit spaghetti-strap bodycon mini dress, thin straps, square slightly curved neckline, fitted waist, mid-thigh straight hem, fine vertical ribbing, white pointed-toe stiletto pumps included\n鞋履替换：用这双鞋替换服装自带的鞋——白色尖头浅口高跟鞋，细高跟，鞋面光面简洁、无装饰、无系带。；white pointed-toe stiletto pumps, low-cut vamp, slim high heel, smooth plain upper, no straps, minimalist no decoration；服装本身保持不变，不要改变服装的款式、颜色和细节。\n姿势与机位：按主参考图左most正面面板提取：身体正对镜头，头部端正、视线直视镜头，肩部放松水平，双臂自然垂于身侧、手指放松，双腿并拢站直，双脚并拢，重心均匀；展示图为灰色关节人偶全身。非自拍。；front-facing full-body standing pose, head upright looking directly at camera, relaxed level shoulders, arms resting naturally at sides, legs together, feet together, even weight distribution, eye-level camera\n其他信息：浅暖灰摄影棚背景，柔和均匀漫射光，专业单反人像摄影，真实皮肤纹理，全身入镜（头顶至鞋底完整，上下留少量空间）；保留身份参考的左眼下小痣与珍珠耳钉，清淡妆容；无文字无水印。\n场景与光线：默认简洁自然环境、柔和自然光、真实摄影质感；其他信息指定场景或风格时以其为准。\n不要文字、水印、logo、品牌标志、签名、第二个人、重复人物、错误手指或多余肢体。",
+      "characterId": "char_20261221_blondebob",
+      "characterName": "浅金短卷发白裙角色",
+      "sourceType": "character",
+      "referenceImageId": "img_20261221_blonde_card_studio",
+      "assetIds": [
+        "hair_20261221_blondebob",
+        "outfit_20261221_whiteribbed",
+        "shoe_20261221_whitepumps",
+        "pose_20261221_blonde_frontstand"
+      ],
+      "assetLabels": [
+        "浅金色短波波卷发",
+        "白色罗纹细肩带连衣短裙",
+        "白色尖头细高跟鞋",
+        "正面自然站姿（浅金短发角色）"
+      ],
+      "notes": "浅暖灰摄影棚背景，柔和均匀漫射光，专业单反人像摄影，真实皮肤纹理，全身入镜；保留左眼下小痣与珍珠耳钉，无文字无水印。",
+      "width": 1344,
+      "height": 1792,
+      "createdAt": "2026-12-21T15:30:20.936Z"
+    },
+    {
+      "id": "render_20261221_001",
+      "imageId": "img_20261221_render1",
+      "prompt": "生成一张新的角色图，不是角色卡。不要卡面排版、九宫格、多视图、文字标签、身高尺或边框。\n3:4 竖版，目标 4K；单人，全身或七分身，主体清晰。\n附件第一张是角色身份参考（角色卡或用户上传的图）：保持同一张脸、同一骨相、同一肤色、同一身高和体型；可以沿用参考图的基础发型。不要复制参考图的排版、文字、背景、服装或多视图。\n附件后面的图是本次选中的素材参考（发型 / 服装 / 鞋履 / 姿势）：只提取对应素材的轮廓、结构、颜色、材质和设计细节，用来忠实还原素材；不要复制素材图里的人台、人物、脸、背景、文字、姿势或排版，也不要把素材图当成第二个角色。身份和脸始终以第一张身份参考为准。\n所有角色均为成年人；服装完整、非暴露、非性化；不要内衣、泳装、裸露或性化姿势。\n发型：乌黑超长直发，中分发缝，无刘海，两侧长发垂至腰胯附近，发丝顺直光滑、发尾自然收束；人物右侧耳上方别一枚白色毛绒发夹。；extra-long straight black hair, center part, no bangs, smooth sleek texture, face-framing front strands, hair reaching waist to hips, natural tapered ends, small white fluffy hairclip above one ear\n服装（含鞋履）：白色细吊带连衣裙，平直微弧领口，胸前细密褶皱，收腰腰封式腰节，轻盈半透层叠裙摆，前短后长、高低不对称尖角下摆；成套包含白色细带高跟凉鞋。；white spaghetti-strap dress, straight slightly curved neckline, finely ruched bodice, defined fitted waistband, flowing lightweight layered skirt, asymmetric high-low pointed hem, sheer chiffon-like outer layer, white strappy heeled sandals included\n鞋履替换：用这双鞋替换服装自带的鞋——白色露趾高跟凉鞋，脚趾处一条细横带，脚踝一条细环带，细高跟，鞋面光面简洁、无装饰。；white open-toe heeled sandals, single thin toe strap, thin ankle strap, slim high heel, smooth plain upper, minimalist no decoration；服装本身保持不变，不要改变服装的款式、颜色和细节。\n姿势与机位：按主参考图提取：身体正对镜头，头部端正、视线直视镜头，肩部放松水平，双臂自然垂于身侧，重心均匀；展示图为灰色关节人偶全身。非自拍。；front-facing head-and-shoulders pose, head upright, eyes looking directly at camera, relaxed level shoulders, arms resting naturally at sides, calm gentle expression, eye-level camera\n其他信息：浅暖灰摄影棚背景，柔和均匀漫射光，专业单反人像摄影，真实皮肤纹理，全身入镜，无文字无水印。\n场景与光线：默认简洁自然环境、柔和自然光、真实摄影质感；其他信息指定场景或风格时以其为准。\n不要文字、水印、logo、品牌标志、签名、第二个人、重复人物、错误手指或多余肢体。",
+      "characterId": "char_20261221_whitedress",
+      "characterName": "白裙黑长直角色",
+      "sourceType": "character",
+      "referenceImageId": "img_20261221_anchor",
+      "assetIds": [
+        "hair_20261221_blacklong",
+        "outfit_20261221_whitedress",
+        "shoe_20261221_whiteheels",
+        "pose_20261221_frontstand"
+      ],
+      "assetLabels": [
+        "黑色中分超长直发",
+        "白色细吊带高低摆连衣裙",
+        "白色细带高跟凉鞋",
+        "正面自然站姿"
+      ],
+      "notes": "浅暖灰摄影棚背景，柔和均匀漫射光，专业单反人像摄影，真实皮肤纹理，全身入镜，无文字无水印。",
+      "width": 1344,
+      "height": 1792,
+      "createdAt": "2026-12-21T13:26:45.845557Z"
+    }
+  ],
+  "updatedAt": "2026-12-21T15:38:07.255Z"
+}
